@@ -12,7 +12,7 @@ def czy_pusta(x,y,a,Mozaika):
     return True
 
 
-colors = ["red", "green", "blue", "yellow", "cyan", "magenta", "orange", "pink"]
+colors = ["red", "green", "blue"]
 color(choice(colors))
 tracer(0,0)
 wymiary = 50
